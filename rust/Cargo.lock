@@ -1061,273 +1061,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
-name = "shadow-a2a"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "serde",
- "serde_json",
- "uuid",
-]
-
-[[package]]
-name = "shadow-agents"
-version = "0.1.0"
-dependencies = [
- "async-trait",
- "once_cell",
- "shadow-core",
- "shadow-engine",
- "shadow-tools",
- "parking_lot",
- "regex",
- "rig-core",
- "serde",
- "serde_json",
- "sha2",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "shadow-core"
-version = "0.1.0"
-dependencies = [
- "once_cell",
- "parking_lot",
- "regex",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.21",
- "toml",
- "tracing",
- "uuid",
-]
-
-[[package]]
-name = "shadow-engine"
-version = "0.1.0"
-dependencies = [
- "async-trait",
- "futures",
- "once_cell",
- "shadow-core",
- "reqwest 0.12.28",
- "rig-core",
- "schemars",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "tokio",
- "tokio-stream",
- "tracing",
-]
-
-[[package]]
-name = "shadow-learning"
-version = "0.1.0"
-dependencies = [
- "once_cell",
- "shadow-core",
- "shadow-traces",
- "parking_lot",
- "rand 0.10.4",
- "regex",
- "rusqlite",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "tracing",
- "uuid",
-]
-
-[[package]]
-name = "shadow-mcp"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "shadow-tools",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "shadow-python"
-version = "0.1.0"
-dependencies = [
- "once_cell",
- "shadow-a2a",
- "shadow-agents",
- "shadow-core",
- "shadow-engine",
- "shadow-learning",
- "shadow-mcp",
- "shadow-recipes",
- "shadow-scheduler",
- "shadow-security",
- "shadow-sessions",
- "shadow-skills",
- "shadow-telemetry",
- "shadow-templates",
- "shadow-tools",
- "shadow-traces",
- "shadow-workflow",
- "parking_lot",
- "pyo3",
- "serde",
- "serde_json",
- "tokio",
-]
-
-[[package]]
-name = "shadow-recipes"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "serde",
- "serde_json",
- "toml",
-]
-
-[[package]]
-name = "shadow-scheduler"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "rusqlite",
- "serde",
- "serde_json",
- "time",
- "uuid",
-]
-
-[[package]]
-name = "shadow-security"
-version = "0.1.0"
-dependencies = [
- "async-trait",
- "futures",
- "once_cell",
- "shadow-core",
- "shadow-engine",
- "parking_lot",
- "regex",
- "rusqlite",
- "serde",
- "serde_json",
- "sha2",
- "tempfile",
- "thiserror 2.0.21",
- "tokio-stream",
- "tracing",
- "url",
-]
-
-[[package]]
-name = "shadow-sessions"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "rusqlite",
- "serde",
- "serde_json",
- "uuid",
-]
-
-[[package]]
-name = "shadow-skills"
-version = "0.1.0"
-dependencies = [
- "ed25519-dalek",
- "shadow-core",
- "serde",
- "serde_json",
- "toml",
-]
-
-[[package]]
-name = "shadow-telemetry"
-version = "0.1.0"
-dependencies = [
- "async-trait",
- "futures",
- "shadow-core",
- "shadow-engine",
- "parking_lot",
- "rusqlite",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.21",
- "tokio-stream",
- "tracing",
-]
-
-[[package]]
-name = "shadow-templates"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "serde",
- "serde_json",
- "toml",
-]
-
-[[package]]
-name = "shadow-tools"
-version = "0.1.0"
-dependencies = [
- "meval",
- "once_cell",
- "shadow-core",
- "shadow-engine",
- "shadow-security",
- "parking_lot",
- "regex",
- "reqwest 0.12.28",
- "rig-core",
- "rusqlite",
- "schemars",
- "serde",
- "serde_json",
- "sha2",
- "tempfile",
- "thiserror 2.0.21",
- "tokio",
- "tracing",
- "uuid",
-]
-
-[[package]]
-name = "shadow-traces"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "parking_lot",
- "rusqlite",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.21",
- "tracing",
-]
-
-[[package]]
-name = "shadow-workflow"
-version = "0.1.0"
-dependencies = [
- "shadow-core",
- "serde",
- "serde_json",
- "toml",
-]
-
-[[package]]
 name = "openssl-probe"
 version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1615,9 +1348,9 @@ dependencies = [
 
 [[package]]
 name = "rand"
-version = "0.10.4"
+version = "0.10.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+checksum = "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7"
 dependencies = [
  "chacha20",
  "getrandom 0.4.2",
@@ -2153,13 +1886,280 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.1"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
 dependencies = [
  "cfg-if",
  "cpufeatures",
  "digest",
+]
+
+[[package]]
+name = "shadow-a2a"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "uuid",
+]
+
+[[package]]
+name = "shadow-agents"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "once_cell",
+ "parking_lot",
+ "regex",
+ "rig-core",
+ "serde",
+ "serde_json",
+ "sha2",
+ "shadow-core",
+ "shadow-engine",
+ "shadow-tools",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "shadow-core"
+version = "0.1.0"
+dependencies = [
+ "once_cell",
+ "parking_lot",
+ "regex",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "thiserror 2.0.21",
+ "toml",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
+name = "shadow-engine"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "futures",
+ "once_cell",
+ "reqwest 0.12.28",
+ "rig-core",
+ "schemars",
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "thiserror 2.0.21",
+ "tokio",
+ "tokio-stream",
+ "tracing",
+]
+
+[[package]]
+name = "shadow-learning"
+version = "0.1.0"
+dependencies = [
+ "once_cell",
+ "parking_lot",
+ "rand 0.10.5",
+ "regex",
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "shadow-traces",
+ "thiserror 2.0.21",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
+name = "shadow-mcp"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "shadow-tools",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "shadow-python"
+version = "0.1.0"
+dependencies = [
+ "once_cell",
+ "parking_lot",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "shadow-a2a",
+ "shadow-agents",
+ "shadow-core",
+ "shadow-engine",
+ "shadow-learning",
+ "shadow-mcp",
+ "shadow-recipes",
+ "shadow-scheduler",
+ "shadow-security",
+ "shadow-sessions",
+ "shadow-skills",
+ "shadow-telemetry",
+ "shadow-templates",
+ "shadow-tools",
+ "shadow-traces",
+ "shadow-workflow",
+ "tokio",
+]
+
+[[package]]
+name = "shadow-recipes"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "toml",
+]
+
+[[package]]
+name = "shadow-scheduler"
+version = "0.1.0"
+dependencies = [
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "time",
+ "uuid",
+]
+
+[[package]]
+name = "shadow-security"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "futures",
+ "once_cell",
+ "parking_lot",
+ "regex",
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "sha2",
+ "shadow-core",
+ "shadow-engine",
+ "tempfile",
+ "thiserror 2.0.21",
+ "tokio-stream",
+ "tracing",
+ "url",
+]
+
+[[package]]
+name = "shadow-sessions"
+version = "0.1.0"
+dependencies = [
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "uuid",
+]
+
+[[package]]
+name = "shadow-skills"
+version = "0.1.0"
+dependencies = [
+ "ed25519-dalek",
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "toml",
+]
+
+[[package]]
+name = "shadow-telemetry"
+version = "0.1.0"
+dependencies = [
+ "async-trait",
+ "futures",
+ "parking_lot",
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "shadow-engine",
+ "tempfile",
+ "thiserror 2.0.21",
+ "tokio-stream",
+ "tracing",
+]
+
+[[package]]
+name = "shadow-templates"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "toml",
+]
+
+[[package]]
+name = "shadow-tools"
+version = "0.1.0"
+dependencies = [
+ "meval",
+ "once_cell",
+ "parking_lot",
+ "regex",
+ "reqwest 0.12.28",
+ "rig-core",
+ "rusqlite",
+ "schemars",
+ "serde",
+ "serde_json",
+ "sha2",
+ "shadow-core",
+ "shadow-engine",
+ "shadow-security",
+ "tempfile",
+ "thiserror 2.0.21",
+ "tokio",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
+name = "shadow-traces"
+version = "0.1.0"
+dependencies = [
+ "parking_lot",
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "tempfile",
+ "thiserror 2.0.21",
+ "tracing",
+]
+
+[[package]]
+name = "shadow-workflow"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "shadow-core",
+ "toml",
 ]
 
 [[package]]
