@@ -1,0 +1,10 @@
+[package]
+name = "shadow-workflow"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+shadow-core = { path = "../shadow-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }

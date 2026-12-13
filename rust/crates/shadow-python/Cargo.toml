@@ -1,0 +1,32 @@
+[package]
+name = "shadow-python"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "shadow_rust"
+crate-type = ["cdylib"]
+
+[dependencies]
+shadow-core = { path = "../shadow-core" }
+shadow-engine = { path = "../shadow-engine" }
+shadow-security = { path = "../shadow-security" }
+shadow-tools = { path = "../shadow-tools" }
+shadow-agents = { path = "../shadow-agents" }
+shadow-traces = { path = "../shadow-traces" }
+shadow-telemetry = { path = "../shadow-telemetry" }
+shadow-learning = { path = "../shadow-learning" }
+shadow-mcp = { path = "../shadow-mcp" }
+shadow-sessions = { path = "../shadow-sessions" }
+shadow-workflow = { path = "../shadow-workflow" }
+shadow-skills = { path = "../shadow-skills" }
+shadow-recipes = { path = "../shadow-recipes" }
+shadow-templates = { path = "../shadow-templates" }
+shadow-a2a = { path = "../shadow-a2a" }
+shadow-scheduler = { path = "../shadow-scheduler" }
+pyo3 = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+once_cell = { workspace = true }
+parking_lot = { workspace = true }

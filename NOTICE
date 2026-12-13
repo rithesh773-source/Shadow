@@ -1,0 +1,13 @@
+Shadow
+Copyright 2026 Shadow Contributors
+
+This product is a derivative work of OpenJarvis
+(https://github.com/open-jarvis/OpenJarvis), Copyright its original authors,
+licensed under the Apache License, Version 2.0.
+
+Modifications: the project was renamed from OpenJarvis to Shadow (package,
+CLI, crates, desktop app identifiers, documentation and branding assets);
+upstream hosted endpoints (analytics, auto-update, install-script and release
+URLs) were removed or replaced with placeholders; new logos and icons were added.
+
+The Apache License 2.0 applies to this work; see LICENSE.
